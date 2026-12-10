@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "basic",
   "version": "1.0.0",
   "description": "",
@@ -10,4 +11,14 @@
   "author": "",
   "license": "ISC",
   "type": "commonjs"
+=======
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.2.1",
+    "vite": "^8.3.5"
+  }
+>>>>>>> 1532252c7bc8002b8f09996de29a54b08c00c918
 }
